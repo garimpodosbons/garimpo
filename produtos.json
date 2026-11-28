@@ -1428,5 +1428,71 @@
     "affiliateUrl": "https://meli.la/2bEMzyW",
     "featured": true,
     "bestSeller": false
+  },
+  {
+    "id": 142,
+    "name": "Capa P/ Impressora Epson Ecotank L3250 L3210 Impermeável",
+    "category": "Informática e Escritório",
+    "price": "R$21,81",
+    "oldPrice": "R$29,98",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_965948-MLB107736437380_032026-F-capa-p-impressora-epson-ecotank-l3250-l3210-impermeavel.webp",
+    "affiliateUrl": "https://meli.la/2ggNoBs",
+    "featured": true,
+    "bestSeller": false
+  },
+  {
+    "id": 143,
+    "name": "Disjuntor Bipolar 110v/220 16a, 20a, 32a, 40a, 50a Soprano",
+    "category": "Ferramentas",
+    "price": "R$31,88",
+    "oldPrice": "R$44,90",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_938385-MLB89824927663_082025-F-disjuntor-bipolar-110v220--16a-20a-32a-40a-50a-soprano.webp",
+    "affiliateUrl": "https://meli.la/2RhV2gz",
+    "featured": true,
+    "bestSeller": false
+  },
+  {
+    "id": 144,
+    "name": "Colchão Puff Casal Dobrável 3 Em 1 Conforto E Praticidade - Preto - Liso",
+    "category": "Itens de Casa",
+    "price": "R$289,99",
+    "oldPrice": "R$500,00",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_707342-MLA97579876353_112025-F.webp",
+    "affiliateUrl": "https://meli.la/2ZfNKzM",
+    "featured": true,
+    "bestSeller": false
+  },
+  {
+    "id": 145,
+    "name": "Fita Dupla Face Fixa Forte 3m Vhb 12mm X 33m 4910",
+    "category": "Ferramentas",
+    "price": "R$62,39",
+    "oldPrice": "R$72,51",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_862244-MLA99479737238_112025-F.webp",
+    "affiliateUrl": "https://meli.la/2omn9s5",
+    "featured": true,
+    "bestSeller": false
+  },
+  {
+    "id": 146,
+    "name": "Kit 4 Grampo Sargento Abraçadeira De Fixação Manual Rápida Para Madeira Carpintaria De Catraca Metal Nylon Portátil",
+    "category": "Ferramentas",
+    "price": "R$48,49",
+    "oldPrice": "R$78,99",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_843683-MLA111545496403_052026-F.webp",
+    "affiliateUrl": "https://meli.la/2DWeKN8",
+    "featured": true,
+    "bestSeller": false
+  },
+  {
+    "id": 147,
+    "name": "Riscador Manual Para Cortar Vidro Cerâmica Telha Piso Top",
+    "category": "Ferramentas",
+    "price": "R$39,34",
+    "oldPrice": "R$66,69",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_793459-MLB95424617317_102025-F.webp",
+    "affiliateUrl": "https://meli.la/2ecZ6XD",
+    "featured": true,
+    "bestSeller": false
   }
 ]

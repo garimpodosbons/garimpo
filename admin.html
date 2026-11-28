@@ -398,10 +398,11 @@
                                 <option value="Maquiagem">Maquiagem</option>
                                 <option value="Eletrônicos">Eletrônicos</option>
                                 <option value="Ferramentas">Ferramentas</option>
+                                <option value="Informática e Escritório">Informática e Escritório</option>
                                 <option value="Itens de Casa">Itens de Casa</option>
                                 <option value="Games e Consoles">Games e Consoles</option>
                                 <option value="Relógios e Joias">Relógios e Joias</option>
-                                <option value="Suplementos e Nutrição">Suplementos e Nutrição</option>
+                                <option value="Suplementos">Suplementos</option>
                                 <option value="Celulares e Smartphones">Celulares e Smartphones</option>
                             </select>
                         </div>
@@ -524,8 +525,23 @@
         }
 
         function isAllowedCategory(category) {
-            const normalized = normalizeText(category);
-            return !["esportes", "escritorio", "informatica"].includes(normalized);
+            return true;
+        }
+
+        function normalizeProductCategories() {
+            products.forEach(product => {
+                if (normalizeText(product.category) === "suplementos e nutricao") {
+                    product.category = "Suplementos";
+                }
+
+                if (normalizeText(product.category) === "informatica") {
+                    product.category = "Informática e Escritório";
+                }
+
+                if (normalizeText(product.category) === "escritorio") {
+                    product.category = "Informática e Escritório";
+                }
+            });
         }
 
         function updatePreview() {
@@ -596,7 +612,10 @@
                 try {
                     products = JSON.parse(savedProducts);
                     if (!Array.isArray(products)) throw new Error();
+
                     products = products.filter(product => isAllowedCategory(product.category));
+                    normalizeProductCategories();
+
                     saveProducts();
                     return;
                 } catch {
@@ -612,6 +631,8 @@
                 if (!Array.isArray(products)) throw new Error();
 
                 products = products.filter(product => isAllowedCategory(product.category));
+                normalizeProductCategories();
+
                 saveProducts();
             } catch {
                 productList.innerHTML = '<p class="empty">Não foi possível carregar o produtos.json.</p>';
@@ -733,6 +754,7 @@
                 if (!confirm(`Importar ${allowedProducts.length} produto(s)? O catálogo atual será substituído.`)) return;
 
                 products = allowedProducts;
+                normalizeProductCategories();
                 saveProducts();
 
                 alert("Produtos importados!");

@@ -19,8 +19,23 @@ function normalizeText(text) {
 }
 
 function isAllowedCategory(category) {
-    const normalized = normalizeText(category);
-    return !["esportes", "escritorio", "informatica"].includes(normalized);
+    return true;
+}
+
+function normalizeProductCategories() {
+    products.forEach(product => {
+        if (normalizeText(product.category) === "suplementos e nutricao") {
+            product.category = "Suplementos";
+        }
+
+        if (normalizeText(product.category) === "informatica") {
+            product.category = "Informática e Escritório";
+        }
+
+        if (normalizeText(product.category) === "escritorio") {
+            product.category = "Informática e Escritório";
+        }
+    });
 }
 
 function parsePrice(value) {
@@ -76,6 +91,7 @@ async function loadProducts() {
         }
 
         products = products.filter(product => isAllowedCategory(product.category));
+        normalizeProductCategories();
 
         renderCategoryFilters();
         filterProducts();
@@ -96,10 +112,11 @@ function renderCategoryFilters() {
         "Maquiagem",
         "Eletrônicos",
         "Ferramentas",
+        "Informática e Escritório",
         "Itens de Casa",
         "Games e Consoles",
         "Relógios e Joias",
-        "Suplementos e Nutrição",
+        "Suplementos",
         "Celulares e Smartphones"
     ];
 
