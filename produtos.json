@@ -1472,5 +1472,16 @@
     "affiliateUrl": "https://meli.la/1HYU18d",
     "featured": true,
     "bestSeller": false
+  },
+  {
+    "id": 153,
+    "name": "EUCERIN Dual Sérum Facial Antimanchas e Anti-idade 30ml, Anti-Pigment, Clareador, Thiamidol, Ácido Hialurônico",
+    "category": "Skincare",
+    "price": "R$238,45",
+    "oldPrice": "R$339,90",
+    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_771909-MLA103879690815_012026-F.webp",
+    "affiliateUrl": "https://meli.la/1s2nKVr",
+    "featured": true,
+    "bestSeller": false
   }
 ]
